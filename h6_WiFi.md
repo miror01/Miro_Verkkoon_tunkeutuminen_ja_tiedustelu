@@ -26,7 +26,22 @@ Huomasin aiemmasta kuvasta näkyvästä skannauksesta löytyvän verkon "wifi-IT
 
 <img width="897" height="392" alt="h6-2" src="https://github.com/user-attachments/assets/3d4ee2a9-19ee-4941-9251-46a8c0612403" />
 
-wifi-IT-verkon tukiaseman MAC-osoitetta vertailemalla alhaalla löytyviin riveihin, löytyi wifi-IT-verkkoon yhteydessä olevan asiakaslaitteen MAC-osoite. Lippu oli siis `10:F9:6F:AC:53:52`
+wifi-IT-verkon tukiaseman MAC-osoitetta vertailemalla alhaalla löytyviin riveihin, löytyi wifi-IT-verkkoon yhteydessä olevan asiakaslaitteen MAC-osoite. Lippu oli siis `10:F9:6F:AC:53:52`.
+
+<img width="497" height="832" alt="image" src="https://github.com/user-attachments/assets/c08f8e49-3731-4e74-a151-f42a12d50b5e" />
+
+### 03. What is the probe of 78:C1:A7:BF:72:46?
+
+Löysin syöttämällä aiemman komennon `sudo airodump-ng wlan0mon --manufacturer --wps --band abg` uudestaan, listasta asiakaslaitteen, jonka MAC-osoite on sama kuin tehtävänannossa. sen "Probe"-tunnus oli `wifi-offices,Jason`. 
+
+<img width="499" height="184" alt="h6_3" src="https://github.com/user-attachments/assets/59a0fdd4-2eaa-446a-aa30-04003d862c8e" />
+
+Lippu oli `wifi-offices`.
+
+<img width="506" height="864" alt="image" src="https://github.com/user-attachments/assets/d931ce03-b7af-4da4-a8b9-ea04682c1b7c" />
+
+
+
 
 
 
