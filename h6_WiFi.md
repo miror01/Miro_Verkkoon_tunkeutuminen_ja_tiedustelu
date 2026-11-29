@@ -1,4 +1,4 @@
-## a) WiFiChallenge Lab
+## a) WiFiChallenge Lab.
 
 Avasin ensimmäisenä [WiFiChallenge-ympäristön](https://lab.wifichallenge.com/challenges?) ja tutustuin tehtäviin sekä readme:hen. Latasin WiFiChallengen Virtuaalikoneen ja toin sen VirtualBoxiin **File -> Import appliance**-toiminnon kautta ja käynnistin sen. Ekana täytyi vaihtaa näppäimistöasetukset Suomeksi komennolla `setxbkmap fi`, ja sitten aloin tekemään tehtäviä, joihin käytin tarvittaessa myös olemassa olevia ohjeita.
 
@@ -40,12 +40,29 @@ Lippu oli `wifi-offices`.
 
 <img width="506" height="864" alt="image" src="https://github.com/user-attachments/assets/d931ce03-b7af-4da4-a8b9-ea04682c1b7c" />
 
+Tässä kohtaa alkoi olla myöhä joten siirryin tehtävään B.
 
 
+## b) Opitut ja yllättävät asiat.
 
+Opin paljon uutta WiFi-liikenteen analysoimisesta. Kyseisen labran tyyliset tehtävät olivat minulle täysin uusia mutta kiinnostavia. Oli yllättävää, miten paljon tietoa voidaan kerätä täysin passiivisesti liittymättä itse verkkoihin, jos verkkokortti asetetaan monitor-tilaan. Pelkällä skannauksella selvittyi tukiasemien osoitteet, niiden käyttämät kanavat, salaustyypit, laitteiden valmistajat, sekä yhdistettyjen asiakaslaitteiden osoitteet. Probes-osiosta selvittyi myös verkkoja, joita asiakaslaitteet on etsineet, ja tarkemmalla kanavahaulla (tehtävissä parametri `-c`) pääsikin vielä tarkemmin tutkimaan niiden liikennettä.
 
+Huomasin myös nopeasti lukemalla läpi muita tehtäviä, joita en ehtinyt nyt tällä kertaa tekemään, paljon brute-force tyylisiä salasanojen murtoja, kuten komento `aircrack-ng`, ja murtaminen vaikutti yllättävän yksinkertaiselta ohjeiden ja walkthrough:n perusteella.
 
+## c) Suhtautumiseni WLAN:in turvallisuuteen.
 
+Suhtautumiseni muuttui ainakin tietoisemmaksi ja varovaisemmaksi. En tiennyt, että tiettyjen asioiden selvittäminen verkoista voi olla noinkin helppoa. En kuitenkaan vielä huolestunut, koska reitittimien käyttämät oletussalasanat ovat monimutkaisia kirjain- sekä numeroyhdistelmiä joita ei sanalista-tyylisillä hyökkäyksillä pystytä selvittämään. Siinäkin tapauksessa, että joku pääsee käsiksi kotiverkkooni, HTTPS-sivustojen käyttämä TLS-salaus on vielä suojana liikkuvan datan sisällölle.
 
+Julkisissa WiFi-verkoissa tosin pitäisin mielessä, että samat suojaukset eivät suojele käyttäjää niin kuin kotiverkoissa. Tietoja, kuten DNS-kyselyitä, voi näkyä muille verkkoa skannaaville käyttäjille ja tämä on hyvä pitää mielessä.
+
+En huolestu kotiverkkoni turvallisuudesta, mutta tiedän ainakin paremmin, mitä tietoa minusta on saatavilla vaikkapa julkisissa WiFi-yhteyksissä. Kannattaa pitää tietoturva ajan tasalla ja varmistaa omien verkkojen turvallisuus.
+
+## Lähteet.
+
+Iso-Anttila, L. WIFI. Kurssin opintojakson esitysmateriaali. Haaga-Helia ammattikorkeakoulu. Luettu: 29.11.2026
+
+WiFiChallenge Lab Challenges. Luettavissa: https://lab.wifichallenge.com/challenges?. Luettu 29.11.2026
+
+Walkthrough WiFiChallenge Lab v2.0. Luettavissa: https://r4ulcl.com/posts/walkthrough-wifichallenge-lab-2.0/#00-what-is-the-contents-of-the-file-rootflagtxt-on-thevm
 
 
