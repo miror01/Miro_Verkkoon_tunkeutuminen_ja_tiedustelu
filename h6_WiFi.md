@@ -34,7 +34,7 @@ wifi-IT-verkon tukiaseman MAC-osoitetta vertailemalla alhaalla löytyviin riveih
 
 Löysin syöttämällä aiemman komennon `sudo airodump-ng wlan0mon --manufacturer --wps --band abg` uudestaan, listasta asiakaslaitteen, jonka MAC-osoite on sama kuin tehtävänannossa. sen "Probe"-tunnus oli `wifi-offices,Jason`. 
 
-<img width="499" height="184" alt="h6_3" src="https://github.com/user-attachments/assets/59a0fdd4-2eaa-446a-aa30-04003d862c8e" />
+<img width="699" height="284" alt="h6_3" src="https://github.com/user-attachments/assets/59a0fdd4-2eaa-446a-aa30-04003d862c8e" />
 
 Lippu oli `wifi-offices`.
 
