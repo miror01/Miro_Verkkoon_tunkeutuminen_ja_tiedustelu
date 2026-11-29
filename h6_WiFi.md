@@ -8,5 +8,29 @@ Tehtävässä pyydettiin `/root/flag.txt` sisältöä, joten kokeilin ekana kome
 
 <img width="701" height="386" alt="h6_0" src="https://github.com/user-attachments/assets/1390e9f5-0726-436a-af67-6509e12df665" />
 
+### 01. What is the channel that the wifi-global Access Point is currently using?
+
+Ajoin ekana ohjeiden mukaan komennon `sudo airmon-ng start wlan0`. Se käynnistää verkon monitoroinnin, kuten luentomateriaaleissa ohjeistetaankin.
+
+Seuraavaksi skannasin verkot komennolla `sudo airodump-ng wlan0mon --manufacturer --wps --band abg`, josta löysin kohdan `wifi-global`, ja näin että se käyttää kanavaa 44.
+
+<img width="890" height="419" alt="h6_1" src="https://github.com/user-attachments/assets/c2111774-3ca8-4e50-bbcf-45430f8d7250" />
+
+44 toimi lippuna ja tehtävä on suoritettu.
+
+<img width="495" height="755" alt="image" src="https://github.com/user-attachments/assets/6529f33c-e24b-463d-b038-57e24e65f2bb" />
+
+### 02. What is the MAC of the wifi-IT client?
+
+Huomasin aiemmasta kuvasta näkyvästä skannauksesta löytyvän verkon "wifi-IT", ja sen sijaitsevan kanavalla 11, joten ajoin komennon `sudo airodump-ng wlan0mon --manufacturer --wps -c11`. `-c11` tarkentaa haun pelkästään kanavalle 11.
+
+<img width="897" height="392" alt="h6-2" src="https://github.com/user-attachments/assets/3d4ee2a9-19ee-4941-9251-46a8c0612403" />
+
+wifi-IT-verkon tukiaseman MAC-osoitetta vertailemalla alhaalla löytyviin riveihin, löytyi wifi-IT-verkkoon yhteydessä olevan asiakaslaitteen MAC-osoite. Lippu oli siis `10:F9:6F:AC:53:52`
+
+
+
+
+
 
 
