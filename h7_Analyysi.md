@@ -9,6 +9,13 @@ TCP/IP-mallissa on neljä kerrosta, ne ovat:
 * Link layer / Linkkikerros: ARP
 
 
+TCP-yhteys muodostetaan yleensä kolmessa vaiheessa:
+
+* SYN – asiakas pyytää yhteyttä.
+* SYN-ACK – palvelin vastaa pyyntöön.
+* ACK – asiakas vahvistaa yhteyden.
+
+
 ### Verkkoliitännät
 
 Tarkoittaa verkkoliitäntää jonka kautta liikenne kulkee. Se voi olla virtuaalinen tai fyysinen ja verkkoliitäntöjen nimet kertoo usein verkkoliitännän tyypistä. Kaikissa koneissa on esimerkiksi lo, eli loopback liitäntä, jolla localhost-yhteys muodostetaan.
@@ -37,3 +44,9 @@ tls                      # Salattu TLS-liikenne
 tcp.port == 443          # Tietyn portin tarkastelu 
 arp                      # ARP-paketit
 ```
+
+### Radiosignaalien tutkiminen
+
+SDR tarkoittaa Software Defined Radio:ta, eli ohjelmistopohjaista radiota. Sitä voidaan käyttää langattomien signaalien vastaanottamiseen, tallentamiseen, ja analysointiin.
+
+Kurssilla olemme käyttäneet tähän sovellusta `rtl_433`, joka toimii komennolla rtl_433 *tiedosto*
