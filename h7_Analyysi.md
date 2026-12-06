@@ -9,15 +9,18 @@ TCP/IP-mallissa on neljä kerrosta, ne ovat:
 * Link layer / Linkkikerros: ARP
 
 
-### Network Interfaces
+### Verkkoliitännät
 
 Tarkoittaa verkkoliitäntää jonka kautta liikenne kulkee. Se voi olla virtuaalinen tai fyysinen ja verkkoliitäntöjen nimet kertoo usein verkkoliitännän tyypistä. Kaikissa koneissa on esimerkiksi lo, eli loopback liitäntä, jolla localhost-yhteys muodostetaan.
 
 Muita etuliitteitä ovat muun muassa 
 * en, eli Ethernet-yhteys
 * wl, joka tarkoittaa WLAN:ia.
+* lo, eli loopback
 
 Esimerkkejä tällaisista verkkoliitäntöjen nimistä ovat wlp4s0, ja enp1s0.
+
+Verkkoliitäntöjen tarkasteluun voidaan käyttää komentoja kuten `ip a`
 
 
 ### Wireshark
