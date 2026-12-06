@@ -94,5 +94,11 @@ Etsin ja latasin rtl_433 github repositoriosta BurnhardBBQ-radiosignaalitallente
 <img width="761" height="407" alt="h7" src="https://github.com/user-attachments/assets/9270e767-b7b9-4f62-a00c-1a6b64840786" />
 
 
+## Lähteet.
+
+Verkkoon tunkeutuminen ja tiedustelu- kurssimateriaalit
+
+rtl_433 tests. https://github.com/merbanan/rtl_433_tests/tree/master/tests.
+
 
 
